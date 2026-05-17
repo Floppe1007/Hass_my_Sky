@@ -1,6 +1,8 @@
 from __future__ import annotations
 from pathlib import Path
 
+from homeassistant.components.frontend import async_register_built_in_panel
+from homeassistant.components.http import StaticPathConfig
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.core import HomeAssistant
 
@@ -20,13 +22,12 @@ from .api import (
 async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     frontend_dir = Path(__file__).parent / "frontend"
 
-    hass.http.register_static_path(
-        "/familienkalender",
-        str(frontend_dir),
-        cache_headers=True,
-    )
+    await hass.http.async_register_static_paths([
+        StaticPathConfig("/familienkalender", str(frontend_dir), cache_headers=True)
+    ])
 
-    hass.components.frontend.async_register_built_in_panel(
+    async_register_built_in_panel(
+        hass,
         "iframe",
         "Familienkalender",
         sidebar_icon="mdi:calendar-heart",
