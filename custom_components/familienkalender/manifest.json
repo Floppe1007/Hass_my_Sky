@@ -3,9 +3,9 @@
   "name": "Familienkalender",
   "version": "1.0.0",
   "config_flow": true,
-  "documentation": "https://github.com/YOUR_REPO",
+  "documentation": "https://github.com/Floppe1007/Hass_my_Sky",
   "requirements": [],
-  "dependencies": ["frontend"],
-  "codeowners": [],
+  "dependencies": [],
+  "codeowners": ["@Floppe1007"],
   "iot_class": "local_polling"
 }

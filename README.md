@@ -4,7 +4,7 @@ MySkylight-style family calendar panel for Home Assistant.
 
 ## Installation (HACS)
 
-1. HACS → Integrations → ⊕ → enter this repo URL
+1. HACS → Integrations → ⊕ → `https://github.com/Floppe1007/Hass_my_Sky`
 2. Restart HA
 3. Settings → Integrations → Add → Familienkalender
 4. Follow setup wizard
