@@ -29,9 +29,8 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     async_register_built_in_panel(
         hass,
         "iframe",
-        "Familienkalender",
-        sidebar_icon="mdi:calendar-heart",
         sidebar_title="Familienkalender",
+        sidebar_icon="mdi:calendar-heart",
         config={"url": "/familienkalender/index.html"},
         require_admin=False,
     )
